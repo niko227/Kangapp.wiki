@@ -1,0 +1,3 @@
+Una vez que dos usuarios de Kangapp confirman sus datos (tanto de cuenta como bancarios), se producen los payins correspondientes a la wallet de MangoPay del usuario propietario de la tarjeta y, efectivamente, los códigos no serán válidos hasta ese momento. Por otro lado, cuando el trato se termine de confirmar, los payouts correspondientes se generarán automáticamente y sus ids se podrán ver desde el panel de administración. 
+
+Los payouts tardan en validarse un tiempo, tal y como se indica en la documentación de MangoPay, por lo que en el dashboard aparecerán como creadas pero no validadas hasta pasadas unas horas.

@@ -1,0 +1,1 @@
+Adreça: http://46.101.24.238/phpmyadmin
